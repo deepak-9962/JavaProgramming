@@ -15,6 +15,7 @@ public class MaximumElement {
             if(arr[i]>max)
                 max=arr[i];//-  - 9
         }
+        Arrays.sort
         System.out.println("the maximum element of the array is:"+max);
     }
 }

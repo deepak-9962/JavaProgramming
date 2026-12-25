@@ -1,30 +1,26 @@
 import java.util.Scanner;
 public class MoveZerosToEnd {
-    public static void main(String args[]){
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.println("enter the array length:");
-        int n = sc.nextInt();
-        int arr[] = new int[n];
-        System.out.println("Enter the array elements:");
-        for (int i = 0; i < n; i++) {//input of the array
+        System.out.println("Enter the size of the array");
+        int n =  sc.nextInt();
+        int[] arr = new int[n];
+
+        for(int i = 0; i < n; i++){
             arr[i] = sc.nextInt();
         }
-        int temp[]=new int[n];
-        int j=0;
-        for(int i=0;i<n;i++){
-            if(arr[i]!=0){
-                temp[j]=arr[i];
+        int j = 0;
+        for(int i = 0; i < arr.length; i++){
+            if(arr[i] != 0){
+                arr[j] = arr[i];
                 j++;
             }
         }
-        for(int i=0;i<temp.length;i++){
-            arr[i]=temp[i];
+        for(int i = j; i < arr.length; i++){
+            arr[i] = 0;
         }
-        for(int i=temp.length;i<n;i++){
-            arr[i]=0;
-        }
-        for(int i=0;i<n;i++){
-            System.out.print(arr[i]+" ");
+        for( int num : arr){
+            System.out.println(num);
         }
     }
 }
